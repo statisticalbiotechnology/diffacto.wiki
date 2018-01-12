@@ -1,5 +1,6 @@
 Using a machine with miniconda the followin set of commands seem to work:
-```cd diffacto/src/
+```
+cd diffacto/src/
 conda create -n diffacto_pack_35 python=3.5
 source activate diffacto_pack_35
 conda install numpy scipy pandas networkx scikit-learn pip
